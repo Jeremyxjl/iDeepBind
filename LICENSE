@@ -1,0 +1,48 @@
+iDeepBind Non-Commercial Academic Research License
+Version 1.0
+
+Copyright (c) 2026 iDeepBind contributors
+
+1. Scope
+
+This license applies only to original iDeepBind source code made available
+by its copyright holders under this license (the "Software"). It does not
+cover datasets, example sequences, model weights, checkpoints, or third-party
+code and components. No rights to those materials are granted here. Consult
+their respective rights holders and applicable terms before using them.
+
+2. Permission
+
+Subject to the conditions below, the copyright holders grant you a
+non-exclusive, worldwide, royalty-free license to use, copy, modify, and
+redistribute the Software, in original or modified form, solely for
+non-commercial academic research. You may publish research findings
+resulting from permitted use of the Software.
+
+3. Conditions
+
+Keep this copyright notice and the full license text with all copies and
+substantial portions of the Software. If you distribute a modified version,
+clearly identify your changes. Distribute the Software and any modified
+versions only under these terms.
+
+4. Other uses
+
+Non-commercial academic research means scholarly investigation that is
+not directed toward commercial advantage or monetary compensation for
+use of the Software. Commercial uses include incorporating the Software
+into a commercial product or service, providing paid analyses using the
+Software, and using it for commercial product development.
+
+Any use outside the permission granted above requires separate prior
+written permission from the relevant copyright holders. All rights not
+expressly granted are reserved.
+
+5. Disclaimer
+
+To the extent permitted by applicable law, the Software is provided "as is",
+without warranty of any kind, express or implied, including warranties of
+merchantability, fitness for a particular purpose, and non-infringement.
+The copyright holders and contributors are not liable for any claims,
+damages, or other liability arising from the Software or its use, whether
+in contract, tort, or otherwise.
