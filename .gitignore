@@ -1,5 +1,7 @@
-/embedding/
-/result/
+/embedding/*
+!/embedding/.gitkeep
+/result/*
+!/result/.gitkeep
 __pycache__/
 *.py[cod]
 *.log
